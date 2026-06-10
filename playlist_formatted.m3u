@@ -1,0 +1,64 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="Smart CWDN Stream" group-title="Xtream Playlists", Smart CWDN Stream
+http://smart.cwdn.cx:80/get.php?username=5sxdiau6up&password=br0grnixi6&type=m3u
+
+#EXTINF:-1 tvg-name="NeoYJPW 123456 (M3U Plus)" group-title="Xtream Playlists", NeoYJPW 123456 (M3U Plus)
+http://neoyjpw.top/get.php?username=123456&password=123456&type=m3u_plus
+
+#EXTINF:-1 tvg-name="NeoYJPW 123456 (M3U8 Output)" group-title="Xtream Playlists", NeoYJPW 123456 (M3U8 Output)
+http://neoyjpw.top:8080/get.php?username=123456&password=123456&type=m3u_plus&output=m3u8
+
+#EXTINF:-1 tvg-name="NeoYJPW User 1" group-title="Xtream Playlists", NeoYJPW User 1
+http://neoyjpw.top/get.php?username=1&password=1&type=m3u_plus
+
+#EXTINF:-1 tvg-name="NeoYJPW User 1 (M3U8)" group-title="Xtream Playlists", NeoYJPW User 1 (M3U8)
+http://neoyjpw.top:8080/get.php?username=1&password=1&type=m3u_plus&output=m3u8
+
+#EXTINF:-1 tvg-name="NeoYJPW Private Stream 1" group-title="Xtream Playlists", NeoYJPW Private Stream 1
+http://neoyjpw.top/get.php?username=451671221470707064&password=6991671221470707&type=m3u_plus
+
+#EXTINF:-1 tvg-name="NeoYJPW Private Stream 1 (M3U8)" group-title="Xtream Playlists", NeoYJPW Private Stream 1 (M3U8)
+http://neoyjpw.top:8080/get.php?username=451671221470707064&password=6991671221470707&type=m3u_plus&output=m3u8
+
+#EXTINF:-1 tvg-name="NeoYJPW Private Stream 2" group-title="Xtream Playlists", NeoYJPW Private Stream 2
+http://neoyjpw.top/get.php?username=551669619253587057&password=271669619253587&type=m3u_plus
+
+#EXTINF:-1 tvg-name="NeoYJPW Private Stream 2 (M3U8)" group-title="Xtream Playlists", NeoYJPW Private Stream 2 (M3U8)
+http://neoyjpw.top:8080/get.php?username=551669619253587057&password=271669619253587&type=m3u_plus&output=m3u8
+
+#EXTINF:-1 tvg-name="NeoYJPW Antonio" group-title="Xtream Playlists", NeoYJPW Antonio
+http://neoyjpw.top/get.php?username=antonio&password=antonio&type=m3u_plus
+
+#EXTINF:-1 tvg-name="NeoYJPW Antonio (M3U8)" group-title="Xtream Playlists", NeoYJPW Antonio (M3U8)
+http://neoyjpw.top:8080/get.php?username=antonio&password=antonio&type=m3u_plus&output=m3u8
+
+#EXTINF:-1 tvg-name="NeoYJPW Fernando" group-title="Xtream Playlists", NeoYJPW Fernando
+http://neoyjpw.top/get.php?username=fernando&password=fernando&type=m3u_plus
+
+#EXTINF:-1 tvg-name="NeoYJPW Fernando (M3U8)" group-title="Xtream Playlists", NeoYJPW Fernando (M3U8)
+http://neoyjpw.top:8080/get.php?username=fernando&password=fernando&type=m3u_plus&output=m3u8
+
+#EXTINF:-1 tvg-name="GitHub Free IPTV Hunter CE2B" group-title="GitHub Streams", GitHub Free IPTV Hunter CE2B
+https://raw.githubusercontent.com/Mesbahikarim03-svg/IPTV_jdj/main/FIW_1780379521_1_8d0333_FREE_IPTV_WORLD_Hunter_CE2B.m3u
+
+#EXTINF:-1 tvg-name="GitHub Free IPTV Hunter E2B4" group-title="GitHub Streams", GitHub Free IPTV Hunter E2B4
+https://raw.githubusercontent.com/Mesbahikarim03-svg/IPTV_jdj/main/FIW_1780379526_1_f81cb7_FREE_IPTV_WORLD_Hunter_E2B4.m3u
+
+#EXTINF:-1 tvg-name="GitHub Free IPTV Hunter 2061" group-title="GitHub Streams", GitHub Free IPTV Hunter 2061
+https://raw.githubusercontent.com/Mesbahikarim03-svg/IPTV_jdj/main/FIW_1780379583_2_512b0f_FREE_IPTV_WORLD_Hunter_2061.m3u
+
+#EXTINF:-1 tvg-name="GitHub Free IPTV Hunter 26E1" group-title="GitHub Streams", GitHub Free IPTV Hunter 26E1
+https://raw.githubusercontent.com/Mesbahikarim03-svg/IPTV_jdj/main/FIW_1780379616_1_d7ced9_FREE_IPTV_WORLD_Hunter_26E1.m3u
+
+#EXTINF:-1 tvg-name="GitHub Free IPTV Hunter D0F7" group-title="GitHub Streams", GitHub Free IPTV Hunter D0F7
+https://raw.githubusercontent.com/Mesbahikarim03-svg/IPTV_jdj/main/FIW_1780379648_1_2712b6_FREE_IPTV_WORLD_Hunter_D0F7.m3u
+
+#EXTINF:-1 tvg-name="GitHub Free IPTV Hunter 388D" group-title="GitHub Streams", GitHub Free IPTV Hunter 388D
+https://raw.githubusercontent.com/Mesbahikarim03-svg/IPTV_jdj/main/FIW_1780379675_1_cb723b_FREE_IPTV_WORLD_Hunter_388D.m3u
+
+#EXTINF:-1 tvg-name="GitHub Free IPTV Hunter FA2D" group-title="GitHub Streams", GitHub Free IPTV Hunter FA2D
+https://raw.githubusercontent.com/Mesbahikarim03-svg/IPTV_jdj/main/FIW_1780379699_1_bc2359_FREE_IPTV_WORLD_Hunter_FA2D.m3u
+
+#EXTINF:-1 tvg-name="GitHub Free IPTV Hunter 354E" group-title="GitHub Streams", GitHub Free IPTV Hunter 354E
+https://raw.githubusercontent.com/Mesbahikarim03-svg/IPTV_jdj/main/FIW_1780379723_1_192b1a_FREE_IPTV_WORLD_Hunter_354E.m3u
